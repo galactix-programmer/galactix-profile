@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Shubhanga</h1>
-<h3 align="center">Hardware engineer | freelance frontend web Developer | Strapi | UI design Enthusiast</h3>
+<h3 align="center">Hardware engineer | part-time frontend web Developer | Strapi | UI design Enthusiast</h3>
 
 - 🔭 I’m currently working on **Building frontend websites using Typescript, hardware design, JS and modern frontend technologies like Next.js**
 
