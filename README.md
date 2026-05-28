@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on **Building frontend websites using Typescript, hardware design, JS and modern frontend technologies like Next.js**
 
-- 🌱 I’m currently learning **electrical, CORS, Full Stack Web Development, and PostgreSQL Database**
+- 🌱 I’m currently learning **electrical, Circuit design, CORS, Full Stack Web Development, and PostgreSQL Database**
 
 - 👯 I’m looking to collaborate on **Open source projects related to electronics, TS frontend, Strapi, PostgreSQL backend, Flask APIs, and full stack applications**
 
