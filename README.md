@@ -3,11 +3,11 @@
 
 - 🔭 I’m currently working on **Hardware architecture, Embedded system design, PCB design and reviews**
 
-- 🌱 I’m currently learning **Electronic devices, MCU development prototypes, Hardware Programming**
+- 🌱 I’m currently learning **Electronic devices, MCU development, Programming**
 
 - 👯 I’m looking to collaborate on **Electronic Product development related to your business that I can help with, using my engineering skills**
 
-- 🤝 I’m looking for help with **Rust programming and custom Linux distributions**
+- 🤝 I’m looking for help with **C++ programming and custom Linux distributions**
 
 - ⚡ Fun fact **I enjoy turning ideas into real-world applications and constantly exploring new technologies**
 
