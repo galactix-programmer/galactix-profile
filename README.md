@@ -1,13 +1,13 @@
 <h1 align="center">Hi 👋, I'm Shubhanga</h1>
 <h3 align="center">Hardware engineer | part-time frontend web Developer | Strapi | UI design Enthusiast</h3>
 
-- 🔭 I’m currently working on **Building frontend websites using Typescript, hardware design, JS and modern frontend technologies like Next.js**
+- 🔭 I’m currently working on **Hardware architecture, Embedded system design, PCB design and reviews**
 
-- 🌱 I’m currently learning **electrical, Circuit design, CORS, Full Stack Web Development, and PostgreSQL Database**
+- 🌱 I’m currently learning **Electronic devices, MCU development prototypes, Hardware Programming**
 
-- 👯 I’m looking to collaborate on **Open source projects related to electronics, TS frontend, Strapi, PostgreSQL backend, Flask APIs, and full stack applications**
+- 👯 I’m looking to collaborate on **Electronic Product development related to your business that I can help with, using my engineering skills**
 
-- 🤝 I’m looking for help with **Improving backend architecture, scaling applications, and understanding DBMS concepts**
+- 🤝 I’m looking for help with **Rust programming and custom Linux distributions**
 
 - ⚡ Fun fact **I enjoy turning ideas into real-world applications and constantly exploring new technologies**
 
